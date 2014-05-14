@@ -1,0 +1,5 @@
+Since git 1.8.4 it is possible to add and update submodules to a certain depth:
+
+http://stackoverflow.com/questions/2144406/git-shallow-submodules
+
+This functionality is particularly useful for accessing the large reference repositories.
