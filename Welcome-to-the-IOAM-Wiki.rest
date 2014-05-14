@@ -1,5 +1,4 @@
-Welcome to the ioam-builder wiki!
 
-These wiki pages contain notes for developers that will migrate to the official documentation over time.
+These wiki pages contain notes for developers. These notes are intended to be temporary - once polished, pages are to move over to the official documentation.
 
 
