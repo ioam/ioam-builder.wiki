@@ -1,0 +1,5 @@
+
+Notes
+=====
+
+* On doozy, ``gcal_10000.typ`` needs to be in ``/var/lib/buildbot/docs/Documents/Topographica`` in order to be found by  ``param.resolve_path`` (for GCAL_Tutorial.ipynb).
