@@ -1,5 +1,11 @@
-
 Notes
 =====
 
-* On doozy, ``gcal_10000.typ`` needs to be in ``/var/lib/buildbot/docs/Documents/Topographica`` in order to be found by  ``param.resolve_path`` (for GCAL_Tutorial.ipynb).
+* On doozy, ``gcal_10000.typ`` needs to be in ``/var/lib/buildbot/docs/Documents/Topographica`` in order to be found by  ``param.resolve_path`` (for GCAL_Tutorial.ipynb). Maybe the typ file should also be in ``/home/topo-buildbot/Documents/Topographica`` for good measure.
+
+* Doozy needs a ``.topographicarc`` as ``param.resolve_path.search_paths`` is broken. It should be in ``/home/topo-buildbot`` with contents::
+
+
+   import param
+   from topo.misc.commandline import default_output_path
+   param.resolve_path.search_paths.append(default_output_path())
