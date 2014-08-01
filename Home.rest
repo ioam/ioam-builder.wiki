@@ -8,3 +8,5 @@ Notes
    import param
    from topo.misc.commandline import default_output_path
    param.resolve_path.search_paths.append(default_output_path())
+
+* ***NOTE: MAKE SURE YOU HAVE CLEAN WORKING DIRECTORY WHEN CREATING SNAPSHOTS FOR DOOZY!***
