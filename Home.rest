@@ -10,3 +10,38 @@ Notes
    param.resolve_path.search_paths.append(default_output_path())
 
 * **MAKE SURE YOU HAVE CLEAN WORKING DIRECTORY WHEN CREATING SNAPSHOTS FOR DOOZY!**
+
+Some docker usage examples
+==========================
+
+```
+docker logs master
+docker rm master
+docker stop master
+
+docker run --name=master -p 8000:8000 -p 8010:8010 -p 10000:9989 -d purism/buildbot-master
+
+
+# MASTER
+docker cp master.cfg master:/master/master.cfg; docker exec -it master bash
+docker cp master.cfg master:/master/master.cfg
+docker cp listener.py master:/master/listener.py
+docker cp holoviews-buildbot.sh master:/master/holoviews-buildbot.sh
+
+# SLAVE
+
+docker cp holoviews-buildbot.sh minislave:/slave/holoviews-buildbot.sh
+docker cp ref_data.py minislave:/slave/ref_data.py
+docker cp run_buildbot_slave.sh minislave:/slave/run_buildbot_slave.sh
+
+
+docker stop master; docker start master
+docker stop minislave; docker start minislave
+
+docker exec -d master python /master/listener.py
+
+docker ps
+
+docker exec -it master bash
+docker exec -it minislave bash
+```
